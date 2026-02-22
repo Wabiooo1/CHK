@@ -1,0 +1,334 @@
+[
+  {
+    "site_url": "https://artistpush.me/collections/instagram-promotion?srsltid=AfmBOopbYG01q3oAm_VIEXjetXZi-LXbl1iSr-UaMkA6nQ-_nok_ZTaQ",
+    "product_url": "https://artistpush.me/collections/youtube-promotion",
+    "product_name": "All",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://artistpush.me/checkouts/cn/hWN8vpRwwByMTEjVoRdtF7Cc/en-co?_r=AQABcV21I4SaNM4P-7bSnsEuXQzmpliGWNUKZ4qTw5_R4R4",
+    "top_gateway": "Shopify Payments",
+    "top_score": 120,
+    "all_gateways": {
+      "Shopify Payments": {
+        "score": 120,
+        "evidence": [
+          "[HTML/scripts] pay\\.shopify\\.com",
+          "[HTML/scripts] shop\\.app",
+          "[HTML/js_vars] Shopify\\.Checkout",
+          "[JS window] ['Shopify']"
+        ]
+      }
+    },
+    "timestamp": "2026-02-18T10:53:43.562072"
+  },
+  {
+    "site_url": "https://www.mediamister.com/buy-instagram-saves",
+    "product_url": "https://www.mediamister.com/buy-instagram-saves",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://www.mediamister.com/view-cart",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T10:54:15.327173"
+  },
+  {
+    "site_url": "https://socialtradia.com/2k-5k-accounts/",
+    "product_url": "https://socialtradia.com/2k-5k-accounts/",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://socialtradia.com/checkout/",
+    "top_gateway": "WooCommerce / Generic",
+    "top_score": 95,
+    "all_gateways": {
+      "WooCommerce / Generic": {
+        "score": 95,
+        "evidence": [
+          "[HTML/js_code] wc-checkout",
+          "[HTML/js_code] wc_checkout_params",
+          "[HTML/html_attrs] woocommerce-checkout",
+          "[HTML/js_vars] wc_checkout_params"
+        ]
+      }
+    },
+    "timestamp": "2026-02-18T10:54:34.600722"
+  },
+  {
+    "site_url": "https://buzzoid.com/buy-instagram-followers/",
+    "product_url": "https://buzzoid.com/buy-instagram-followers/",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://buzzoid.com/checkout",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T10:54:52.659639"
+  },
+  {
+    "site_url": "https://twicsy.com/buy-instagram-followers",
+    "product_url": "https://twicsy.com/buy-instagram-followers",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://twicsy.com/checkout",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T10:55:17.026686"
+  },
+  {
+    "site_url": "https://www.getafollower.com/buy-instagram-post-reach.php",
+    "product_url": "https://www.getafollower.com/buy-instagram-post-reach.php",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://www.getafollower.com/view-cart.php",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T10:55:50.422253"
+  },
+  {
+    "site_url": "https://buzzvoice.com/instagram/followers/order",
+    "error": "Alert Text: Please Enter\nMessage: unexpected alert open: {Alert text : Please Enter}\n  (Session info: MicrosoftEdge=145.0.3800.58)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff6550f6a55\n\t0x7ff6550f6ab4\n\t0x7ff65543ad7a\n\t0x7ff654ecf62e\n\t0x7ff654e89a1c\n\t0x7ff654e88c76\n\t0x7ff654e89843\n\t0x7ff654f50474\n\t0x7ff654f4c913\n\t0x7ff654f5cfd3\n\t0x7ff655111138\n\t0x7ff655119a16\n\t0x7ff6550fe094\n\t0x7ff6550fe1d9\n\t0x7ff6550ec012\n\t0x7ffef46ce8d7\n\t0x7ffef64cc53c\n",
+    "top_gateway": "ERROR",
+    "timestamp": "2026-02-18T10:56:00.391225"
+  },
+  {
+    "site_url": "https://insfollowpro.com/buy-500-instagram-followers/",
+    "product_url": "https://insfollowpro.com/buy-500-instagram-followers/",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://insfollowpro.com/buy-500-instagram-followers/",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T10:56:19.814514"
+  },
+  {
+    "site_url": "https://promosoundgroup.net/products/buy-instagram-followers",
+    "product_url": "https://promosoundgroup.net/products/buy-instagram-followers",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://promosoundgroup.net/checkouts/cn/hWN8vpl1XJo7FwKHjsP1JN1G/en-us?_r=AQABQ3sGsJ_0uIWk6r7mka4y09zs02vNDmCgL2ozkH6rFkk",
+    "top_gateway": "Shopify Payments",
+    "top_score": 120,
+    "all_gateways": {
+      "Shopify Payments": {
+        "score": 120,
+        "evidence": [
+          "[HTML/scripts] pay\\.shopify\\.com",
+          "[HTML/scripts] shop\\.app",
+          "[HTML/js_vars] Shopify\\.Checkout",
+          "[JS window] ['Shopify']"
+        ]
+      }
+    },
+    "timestamp": "2026-02-18T10:56:49.956367"
+  },
+  {
+    "site_url": "https://www.smfollowers.net/shop/instagram/followers-instagram/",
+    "product_url": "https://www.smfollowers.net/product/100-instagram-followers/",
+    "product_name": "100 Instagram Followers$3.00",
+    "price": 3.0,
+    "checkout_reached": true,
+    "final_url": "https://www.smfollowers.net/checkout/",
+    "top_gateway": "WooCommerce / Generic",
+    "top_score": 180,
+    "all_gateways": {
+      "PayPal": {
+        "score": 30,
+        "evidence": [
+          "[HTML/scripts] paypalobjects\\.com"
+        ]
+      },
+      "WooCommerce / Generic": {
+        "score": 180,
+        "evidence": [
+          "[HTML/js_code] woocommerce_checkout",
+          "[HTML/js_code] wc-checkout",
+          "[HTML/js_code] wc_checkout_params",
+          "[HTML/html_attrs] woocommerce-checkout",
+          "[HTML/js_vars] wc_checkout_params",
+          "[DOM visible] #order_review (1x)",
+          "[DOM visible] form.woocommerce-checkout (1x)"
+        ]
+      }
+    },
+    "timestamp": "2026-02-18T10:57:15.973055"
+  },
+  {
+    "site_url": "https://support.squarespace.com/hc/es/articles/206540817-Compra-r%C3%A1pida",
+    "product_url": "https://support.squarespace.com/hc/es/articles/206540817-Compra-r%C3%A1pida",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://support.squarespace.com/checkout",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T10:57:40.923479"
+  },
+  {
+    "site_url": "https://www.widia.com/us/es/resources/tutorials/how-to-find-products-and-add-to-cart.html",
+    "product_url": "https://www.widia.com/us/es/resources/tutorials/how-to-find-products-and-add-to-cart.html",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://www.widia.com/checkout.html",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T10:58:07.310267"
+  },
+  {
+    "site_url": "https://yithemes.com/es/themes/plugins/yith-easy-order-page-for-woocommerce/",
+    "product_url": "https://yithemes.com/es/themes/plugins/yith-easy-order-page-for-woocommerce/?stars=5#reviews_summary",
+    "product_name": "5 ★20",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://yithemes.com/cart/",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T10:58:41.310344"
+  },
+  {
+    "site_url": "https://es.wordpress.org/plugins/wordpress-simple-paypal-shopping-cart/",
+    "product_url": "https://es.wordpress.org/plugins/wordpress-simple-paypal-shopping-cart/",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://es.wordpress.org/checkout",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T10:59:05.569445"
+  },
+  {
+    "site_url": "https://www.mabisy.com/blog-vender-por-internet/como-hacer-que-mas-personas-anadan-productos-a-sus-carritos-de-compra",
+    "product_url": "https://www.mabisy.com/blog-vender-por-internet/como-hacer-que-mas-personas-anadan-productos-a-sus-carritos-de-compra",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://www.mabisy.com/checkout",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T10:59:36.458712"
+  },
+  {
+    "site_url": "https://opamercado.com/?srsltid=AfmBOoqIY2BvLAB4K7sXkW5yjQglNypyoGxy_SreNXmMZ2T17DL1-9gp",
+    "product_url": "https://opamercado.com/producto/hamburguesas-de-cerdo-karmac-90g/",
+    "product_name": "Hamburguesas de Cerdo Karmac 90g$0.86",
+    "price": 0.86,
+    "checkout_reached": true,
+    "final_url": "https://opamercado.com/finalizar-compra/",
+    "top_gateway": "WooCommerce / Generic",
+    "top_score": 95,
+    "all_gateways": {
+      "WooCommerce / Generic": {
+        "score": 95,
+        "evidence": [
+          "[HTML/js_code] wc-checkout",
+          "[HTML/js_code] wc_checkout_params",
+          "[HTML/html_attrs] woocommerce-checkout",
+          "[HTML/js_vars] wc_checkout_params"
+        ]
+      }
+    },
+    "timestamp": "2026-02-18T11:00:29.659842"
+  },
+  {
+    "site_url": "https://apps.shopify.com/essential-post-purchase-upsell?locale=es",
+    "product_url": "https://apps.shopify.com/essential-post-purchase-upsell?locale=es",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://apps.shopify.com/checkout?locale=es",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T11:00:48.094210"
+  },
+  {
+    "site_url": "https://help.etsy.com/hc/es/articles/115013196707-C%C3%B3mo-comprar-un-art%C3%ADculo-en-Etsy",
+    "product_url": "https://help.etsy.com/hc/es/articles/115013196707-C%C3%B3mo-comprar-un-art%C3%ADculo-en-Etsy",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://help.etsy.com/checkout",
+    "top_gateway": "DESCONOCIDO",
+    "top_score": 0,
+    "all_gateways": {},
+    "timestamp": "2026-02-18T11:01:04.262943"
+  },
+  {
+    "site_url": "https://boluda.com/plugins/anadir-cantidad-de-productos-en-la-pagina-de-la-tienda-en-woocommerce/",
+    "product_url": "https://boluda.com/plugins/anadir-cantidad-de-productos-en-la-pagina-de-la-tienda-en-woocommerce/",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://boluda.com/checkout",
+    "top_gateway": "Stripe",
+    "top_score": 755,
+    "all_gateways": {
+      "Stripe": {
+        "score": 755,
+        "evidence": [
+          "[HTML/scripts] js\\.stripe\\.com",
+          "[IFRAME] https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6",
+          "[JS window] ['Stripe']",
+          "[NETWORK] https://js.stripe.com/v3/?ver=v3",
+          "[NETWORK] https://js.stripe.com/v3/?ver=v3",
+          "[NETWORK] https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html",
+          "[NETWORK] https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html",
+          "[NETWORK] https://js.stripe.com/v3/?ver=v3",
+          "[NETWORK] https://js.stripe.com/v3/?ver=v3",
+          "[NETWORK] https://js.stripe.com/v3/controller-with-preconnect-636522016f2bf8b048",
+          "[NETWORK] https://js.stripe.com/v3/controller-with-preconnect-636522016f2bf8b048",
+          "[NETWORK] https://js.stripe.com/v3/elements-inner-card-5fc95f7cb7650f94f159bd686",
+          "[NETWORK] https://js.stripe.com/v3/elements-inner-card-5fc95f7cb7650f94f159bd686",
+          "[NETWORK] https://js.stripe.com/v3/elements-inner-card-5fc95f7cb7650f94f159bd686",
+          "[NETWORK] https://js.stripe.com/v3/elements-inner-card-5fc95f7cb7650f94f159bd686",
+          "[NETWORK] https://js.stripe.com/v3/universal-link-modal-inner-8d1472e16437aff891",
+          "[NETWORK] https://js.stripe.com/v3/universal-link-modal-inner-8d1472e16437aff891",
+          "[NETWORK] https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html",
+          "[NETWORK] https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html",
+          "[NETWORK] https://js.stripe.com/v3/hcaptcha-invisible-19b24eca810cc4957229da4fc9",
+          "[NETWORK] https://js.stripe.com/v3/hcaptcha-invisible-19b24eca810cc4957229da4fc9",
+          "[NETWORK] https://js.stripe.com/v3/?ver=v3",
+          "[NETWORK] https://js.stripe.com/v3/?ver=v3",
+          "[NETWORK] https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html",
+          "[NETWORK] https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html"
+        ]
+      }
+    },
+    "timestamp": "2026-02-18T11:01:27.084761"
+  },
+  {
+    "site_url": "https://wordpress.com/es/plugins/wordpress-simple-paypal-shopping-cart",
+    "product_url": "https://wordpress.com/es/plugins/wordpress-simple-paypal-shopping-cart",
+    "product_name": "N/A",
+    "price": 0.0,
+    "checkout_reached": true,
+    "final_url": "https://wordpress.com/log-in?redirect_to=%2Fplans",
+    "top_gateway": "Stripe",
+    "top_score": 60,
+    "all_gateways": {
+      "Stripe": {
+        "score": 60,
+        "evidence": [
+          "[HTML/api_keys] pk_live_[0-9a-zA-Z]{24,}",
+          "[NETWORK] https://js.stripe.com/v3"
+        ]
+      }
+    },
+    "timestamp": "2026-02-18T11:01:54.007862"
+  }
+]

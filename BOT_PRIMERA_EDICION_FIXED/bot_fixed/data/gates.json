@@ -1,0 +1,53 @@
+{
+    "gates": [
+        {
+            "name": "Stripe",
+            "command": "st",
+            "description": "Stripe via WooCommerce (mysticker.ch)",
+            "type": "auth",
+            "enabled": true
+        },
+        {
+            "name": "PayPal",
+            "command": "pp",
+            "description": "PayPal GraphQL via Sandflex",
+            "type": "auth",
+            "enabled": true
+        },
+        {
+            "name": "Authorize",
+            "command": "az",
+            "description": "Authorize.Net via ActionCamera/Elysium",
+            "type": "charge",
+            "enabled": true
+        },
+        {
+            "name": "Braintree",
+            "command": "bt",
+            "description": "Braintree JS SDK tokenization — pendiente configurar",
+            "type": "auth",
+            "enabled": false
+        },
+        {
+            "name": "Square",
+            "command": "sq",
+            "description": "Square Web Payments SDK — pendiente configurar",
+            "type": "auth",
+            "enabled": false
+        },
+        {
+            "name": "NMI",
+            "command": "nmi",
+            "description": "NMI Direct Post API — pendiente configurar",
+            "type": "auth",
+            "enabled": false
+        },
+        {
+            "name": "Checkout",
+            "command": "cko",
+            "description": "Checkout.com Unified Payments API — pendiente configurar",
+            "type": "auth",
+            "enabled": false
+        }
+    ]
+}
