@@ -1,0 +1,24 @@
+# ════════════════════════════════════════════════════════════════
+#  proxies.txt — CHK PIRATAS
+#  Un proxy por línea. Formatos soportados:
+#
+#  1. host:port:user:pass       (autenticado — Oculus/residencial)
+#  2. ip:port                   (sin auth — se valida con ping <500ms)
+#  3. user:pass@host:port       (formato alternativo autenticado)
+#
+#  Las líneas vacías y las que empiezan con # son ignoradas.
+#  Los proxies ip:port que no respondan en <500ms son descartados.
+# ════════════════════════════════════════════════════════════════
+
+# ── Ejemplos autenticados (Oculus / residencial) ──────────────
+# proxy.oculus-proxy.com:31113:oc-496d97cfc130d9aad7f80416448299dbf4c3598c07a98f5974bcd7f47453a759-country-us-session-ecf91:8wdyl6gczpvq
+# proxy.oculus-proxy.com:31113:oc-TUTOKEN-country-mx-session-abc01:tupassword
+
+# ── Ejemplos ip:port (validados con ping <500ms) ───────────────
+# 192.168.1.100:8080
+# 45.77.123.45:3128
+# 103.15.60.12:8080
+
+# ── Ejemplos formato alternativo ──────────────────────────────
+# usuario:contraseña@proxy.ejemplo.com:8080
+brd.superproxy.io:33335:brd-customer-hl_882ba539-zone-datacenter_proxy1:5c6nce6b4yu6

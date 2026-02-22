@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320">
+  <defs>
+    <!-- Fondo degradado oscuro pirata -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d0d1a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1a0a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a1628;stop-opacity:1" />
+    </linearGradient>
+    <!-- Brillo lateral -->
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:0.15" />
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:0.05" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0.15" />
+    </linearGradient>
+    <!-- Chip gradient -->
+    <linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b" />
+      <stop offset="100%" style="stop-color:#d97706" />
+    </linearGradient>
+    <!-- Brillo borde -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0.8" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softglow">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect width="520" height="320" rx="20" ry="20"/>
+    </clipPath>
+  </defs>
+
+  <!-- Fondo base con clip -->
+  <g clip-path="url(#cardClip)">
+    <rect width="520" height="320" fill="url(#bgGrad)"/>
+    <rect width="520" height="320" fill="url(#shimmer)"/>
+
+    <!-- Círculos decorativos de fondo -->
+    <circle cx="420" cy="60" r="120" fill="none" stroke="#7c3aed" stroke-width="1" opacity="0.15"/>
+    <circle cx="420" cy="60" r="80" fill="none" stroke="#a855f7" stroke-width="1" opacity="0.1"/>
+    <circle cx="100" cy="260" r="90" fill="none" stroke="#06b6d4" stroke-width="1" opacity="0.12"/>
+
+    <!-- Línea decorativa superior -->
+    <rect x="0" y="0" width="520" height="3" fill="url(#borderGrad)" opacity="0.8"/>
+    <!-- Línea decorativa inferior -->
+    <rect x="0" y="317" width="520" height="3" fill="url(#borderGrad)" opacity="0.8"/>
+  </g>
+
+  <!-- Borde tarjeta -->
+  <rect x="1" y="1" width="518" height="318" rx="20" ry="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- ☠️ Logo pirata top-left -->
+  <text x="28" y="48" font-size="28" fill="#a855f7" filter="url(#glow)" font-family="Arial">⭐</text>
+  <text x="58" y="44" font-size="13" fill="#a855f7" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="2" filter="url(#glow)">PIRATA</text>
+
+  <!-- BRAND top-right (VISA / MASTERCARD / etc) -->
+  <text x="{{BRAND_X}}" y="44" font-size="22" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" letter-spacing="1" opacity="0.9">{{BRAND}}</text>
+
+  <!-- Chip EMV -->
+  <rect x="28" y="90" width="52" height="40" rx="6" fill="url(#chipGrad)" opacity="0.95"/>
+  <line x1="28" y1="104" x2="80" y2="104" stroke="#b45309" stroke-width="1.2" opacity="0.6"/>
+  <line x1="28" y1="116" x2="80" y2="116" stroke="#b45309" stroke-width="1.2" opacity="0.6"/>
+  <line x1="47" y1="90" x2="47" y2="130" stroke="#b45309" stroke-width="1.2" opacity="0.6"/>
+  <line x1="62" y1="90" x2="62" y2="130" stroke="#b45309" stroke-width="1.2" opacity="0.6"/>
+  <rect x="47" y="104" width="15" height="12" rx="2" fill="#d97706" opacity="0.5"/>
+
+  <!-- Ondas NFC -->
+  <path d="M 96 100 Q 108 110 96 120" fill="none" stroke="#06b6d4" stroke-width="2" opacity="0.6"/>
+  <path d="M 102 95 Q 118 110 102 125" fill="none" stroke="#06b6d4" stroke-width="1.5" opacity="0.4"/>
+  <path d="M 108 90 Q 128 110 108 130" fill="none" stroke="#06b6d4" stroke-width="1.2" opacity="0.25"/>
+
+  <!-- NÚMERO DE TARJETA -->
+  <text x="28" y="185" font-size="26" fill="#ffffff" font-family="'Courier New', Courier, monospace" letter-spacing="4" filter="url(#softglow)" opacity="0.95">{{CARD_NUMBER}}</text>
+
+  <!-- VALID THRU label -->
+  <text x="28" y="228" font-size="9" fill="#a855f7" font-family="Arial, sans-serif" letter-spacing="2" opacity="0.8">VALID THRU</text>
+  <!-- FECHA -->
+  <text x="28" y="248" font-size="18" fill="#ffffff" font-family="'Courier New', Courier, monospace" letter-spacing="3" filter="url(#glow)">{{EXPIRY}}</text>
+
+  <!-- CVV label -->
+  <text x="200" y="228" font-size="9" fill="#a855f7" font-family="Arial, sans-serif" letter-spacing="2" opacity="0.8">CVV</text>
+  <!-- CVV valor -->
+  <text x="200" y="248" font-size="18" fill="#ffffff" font-family="'Courier New', Courier, monospace" letter-spacing="3" filter="url(#glow)">{{CVV}}</text>
+
+  <!-- BANCO -->
+  <text x="28" y="290" font-size="11" fill="#a855f7" font-family="Arial, sans-serif" letter-spacing="1.5" opacity="0.9" font-weight="bold">{{BANK}}</text>
+
+  <!-- País flag -->
+  <text x="460" y="290" font-size="22" font-family="Arial">{{FLAG}}</text>
+
+  <!-- Línea separadora inferior decorativa -->
+  <line x1="28" y1="270" x2="492" y2="270" stroke="#7c3aed" stroke-width="0.8" opacity="0.3"/>
+</svg>
